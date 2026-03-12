@@ -1,0 +1,15 @@
+{"id":"q-01","question":"How many PTO days do full-time employees receive?","reference_answer":"20 PTO days","expected_sources":["pto_policy.md"],"expected_doc_ids":[],"notes":"core pto"}
+{"id":"q-02","question":"When is annual compliance training due?","reference_answer":"March 31","expected_sources":["employee_handbook.md"],"expected_doc_ids":[],"notes":"deadline"}
+{"id":"q-03","question":"What airfare class is expected for domestic travel?","reference_answer":"economy","expected_sources":["travel_expense_policy.md"],"expected_doc_ids":[],"notes":"travel"}
+{"id":"q-04","question":"What is the meal reimbursement limit per day?","reference_answer":"$75/day","expected_sources":["travel_expense_policy.md"],"expected_doc_ids":[],"notes":"expense"}
+{"id":"q-05","question":"What controls are mandatory for laptops?","reference_answer":"full-disk encryption","expected_sources":["information_security_policy.md"],"expected_doc_ids":[],"notes":"security"}
+{"id":"q-06","question":"How quickly must critical vulnerabilities be remediated?","reference_answer":"7 calendar days","expected_sources":["information_security_policy.md"],"expected_doc_ids":[],"notes":"vuln"}
+{"id":"q-07","question":"How fast must Sev1 incident commander paging happen?","reference_answer":"15 minutes","expected_sources":["incident_response_runbook.md"],"expected_doc_ids":[],"notes":"incident"}
+{"id":"q-08","question":"When should executive notification occur for Sev1 incidents?","reference_answer":"30 minutes","expected_sources":["incident_response_runbook.md"],"expected_doc_ids":[],"notes":"incident"}
+{"id":"q-09","question":"What is required before signing a vendor handling customer data?","reference_answer":"security review and legal review","expected_sources":["procurement_vendor_policy.md"],"expected_doc_ids":[],"notes":"vendor"}
+{"id":"q-10","question":"What purchase threshold needs two quotes?","reference_answer":"$10,000","expected_sources":["procurement_vendor_policy.md"],"expected_doc_ids":[],"notes":"procurement"}
+{"id":"q-11","question":"How many remote days are allowed each week?","reference_answer":"3 days per week","expected_sources":["remote_work_policy.md"],"expected_doc_ids":[],"notes":"remote"}
+{"id":"q-12","question":"What connection method is required for internal apps while remote?","reference_answer":"corporate VPN","expected_sources":["remote_work_policy.md"],"expected_doc_ids":[],"notes":"remote security"}
+{"id":"q-13","question":"When must post-incident reviews be completed?","reference_answer":"5 business days","expected_sources":["incident_response_runbook.md"],"expected_doc_ids":[],"notes":"postmortem"}
+{"id":"q-14","question":"Who approves PTO longer than 5 business days?","reference_answer":"Managers","expected_sources":["pto_policy.md"],"expected_doc_ids":[],"notes":"approval"}
+{"id":"q-15","question":"How soon should code of conduct violations be reported?","reference_answer":"within 24 hours","expected_sources":["employee_handbook.md"],"expected_doc_ids":[],"notes":"conduct"}
